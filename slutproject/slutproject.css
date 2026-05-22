@@ -1,0 +1,351 @@
+ul { 
+   list-style-type: none;
+   margin: 0 auto;
+   padding: 0;
+   overflow: hidden;
+   background-color: #333;
+   max-width: 600px;
+   display: flex;
+   justify-content: center;
+   font-display: auto;
+}
+
+body {
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+h2, p {
+    margin: 10px;
+}
+
+li a, .dropbtn {
+    display: inline-block;
+    color: aqua;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a {
+    display: block;
+    color: lightgray;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover, .dropdown:hover .dropbtn {
+    background-color: #111;
+}
+
+li.dropdown {
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: darkslategray;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: yellow;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover { 
+    background-color: maroon;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.left-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 350px;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.right-image {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 350px;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.reddit-idle {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 170px;
+    left: 580px;
+}
+.discord-idle {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 200px;
+    left: 580px;
+}
+
+.wiki-idle {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 140px;
+    left: 580px;
+}
+
+.the-idle {
+    position: fixed;
+    width: 70px;
+    height: 50px;
+    top: 205px;
+    left: 710px;
+}
+
+.skill-mining {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 250px;
+    left: 365px;
+}
+
+.skill-choppin {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 370px;
+    left: 365px;
+}
+
+.skill-smithing {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 490px;
+    left: 365px;
+}
+
+.world-name-1 {
+    position: fixed;
+    width: 300px;
+    height: 90px;
+    top: 100px;
+    left: 490px;
+}
+.world-name-2 {
+    position: fixed;
+    width: 300px;
+    height: 100px;
+    top: 100px;
+    left: 490px;
+}
+.world-name-3 {
+    position: fixed;
+    width: 300px;
+    height: 100px;
+    top: 100px;
+    left: 490px;
+}
+.world-name-4 {
+    position: fixed;
+    width: 300px;
+    height: 100px;
+    top: 100px;
+    left: 490px;
+}
+.world-name-5 {
+    position: fixed;
+    width: 300px;
+    height: 100px;
+    top: 100px;
+    left: 490px;
+}
+.world-name-6 {
+    position: fixed;
+    width: 300px;
+    height: 100px;
+    top: 100px;
+    left: 490px;
+}
+.world-name-7 {
+    position: fixed;
+    width: 300px;
+    height: 120px;
+    top: 100px;
+    left: 490px;
+}
+
+.skill-fishing {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 220px;
+    left: 365px;
+}
+
+.skill-alchemy {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 340px;
+    left: 365px;
+}
+
+.skill-catching {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 450px;
+    left: 365px;
+}
+
+.skill-trapping {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 220px;
+    left: 365px;
+}
+
+.skill-construction {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 330px;
+    left: 365px;
+}
+
+.skill-worship {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 455px;
+    left: 365px;
+}
+
+.skill-cooking {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 225px;
+    left: 365px;
+}
+
+.skill-laboratory {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 340px;
+    left: 365px;
+}
+
+.skill-breeding {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 450px;
+    left: 365px;
+}
+
+.skill-gaming {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 220px;
+    left: 365px;
+}
+
+.skill-divinity {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 340px;
+    left: 365px;
+}
+
+.skill-sailing {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 460px;
+    left: 365px;
+}
+
+.skill-farming {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 230px;
+    left: 365px;
+}
+
+.skill-sneaking {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 350px;
+    left: 365px;
+}
+
+.skill-summoning {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 460px;
+    left: 365px;
+}
+
+.skill-spelunking {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 250px;
+    left: 365px;
+}
+
+.skill-research {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 350px;
+    left: 365px;
+}
+
+.skill-error {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    top: 450px;
+    left: 365px;
+}
+
+.world-list {
+    width: 600px;
+    height: 150px;
+    list-style-position: inside;
+    margin-top: 60px ;
+    background-color: lightgray;
+    text-align: center;
+}
+
+.world-list li {
+    margin: 19px;
+    width: 40px;
+}
